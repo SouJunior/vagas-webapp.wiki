@@ -58,7 +58,7 @@ Evidência 02:<br/>
 ### Abrindo o Projeto "Sou Junior" no Visual Studio Code
 
 Acesse o Diretório do Projeto:
-Após clonar o repositório, siga as instruções localizadas no README do projeto (aqui)[https://github.com/SouJunior/vagas-frontend]
+Após clonar o repositório, siga as instruções localizadas no README do projeto [aqui](https://github.com/SouJunior/vagas-frontend)
 
 
 
