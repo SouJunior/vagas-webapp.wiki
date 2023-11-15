@@ -60,6 +60,12 @@ Evidência 02:<br/>
 Acesse o Diretório do Projeto:
 Após clonar o repositório, siga as instruções localizadas no README do projeto [aqui](https://github.com/SouJunior/vagas-frontend)
 
+Caso ainda permaneçam dúvidas, acesse o vídeo [aqui](https://www.youtube.com/watch?v=NHOF9wvQkWs), no qual Ricardo Pereira produziu um guia passo a passo para as configurações iniciais do Front End do projeto SouJunior.
+
+
+
+
+
 
 
 
