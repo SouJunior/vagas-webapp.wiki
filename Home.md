@@ -39,26 +39,33 @@ Evidência 02:<br/>
 <img alt="ImageNode" title="#ImageNode" src="https://tecadmin.net/wp-content/uploads/2020/09/download-nodejs-windows.png" width="500px" />
 
 
+### Realizando o fork 
+
+1. Vá para o [repositório principal](https://github.com/SouJunior) do projeto Sou Junior.
+2. Selecione o projeto desejado no repositório.
+3. No canto superior direito da página, clique no botão "Fork". Isso criará uma cópia do projeto em seu próprio perfil no GitHub, permitindo manipulações tranquilas.
+
+### Subir as alterações
+
+1. Vá para a cópia do projeto em seu perfil do GitHub após realizar o fork.
+
+2. No seu ambiente local, abra um terminal e navegue até o diretório desejado. Use o seguinte comando para clonar o repositório:
+
+   ```bash
+   git clone https://github.com/SeuNomeDeUsuario/nome-do-projeto.git
+   ```
+
+### Abrindo o Projeto "Sou Junior" no Visual Studio Code
+
+Acesse o Diretório do Projeto:
+Após clonar o repositório, siga as instruções localizadas no README do projeto (aqui)[https://github.com/SouJunior/vagas-frontend]
 
 
 
 
 
-1. Vá para o repositório principal do projeto.
-2. No canto superior direito da página, clique no botão "Fork".
-3. Isso criará uma cópia do projeto em seu próprio perfil.
 
 
-
-## Instalando o Projeto e Pacotes
-
-1. Siga as instruções de instalação do projeto no arquivo README.
-2. Instale os pacotes necessários usando o gerenciador de pacotes especificado.
-
-Agora você está pronto para começar a colaborar! Este guia proporciona um início rápido para desenvolvedores juniores. 
-Obrigado por participar!
-
-Este guia agora abrange a criação de um fork, a configuração do ambiente local e a instalação do projeto e seus pacotes, oferecendo um ponto de partida claro para desenvolvedores juniores.
 
 
 
